@@ -1,0 +1,822 @@
+/* Esto es para crear una variable, donde mas adelante solo es llamarla. */
+:root {
+    --color-primary: #DE7512;
+    --color-secondary: #1C1A1A;
+}
+
+/* Esto es para modificar las configuraciones predeterminadas del navegador. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Esto es para modificar todas las etiquetas img del index y aplicarles la misma configuración a todas. */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Esto es para modificar unicamente el body, es decir mi espacio de trabajo. */
+body {
+    max-width: 100%;
+}
+
+/* Esto es para modificar todo el header. */
+.barra {
+    padding: 30px;
+    width: 100%;
+    background-color: #080707;
+    font-family: 'Sugo Pro Classic', sans-serif;
+    font-size: x-large;
+    text-align: center;
+}
+
+/* Esto es para modificar el botón del menú hamburguesa. */
+.hamburguesa {
+    display: none;
+}
+
+/* Es para modificar los enlaces de los items de la barra de navegación. */
+.nave {
+    text-decoration: none;
+    padding: 10px;
+    color: var(--color-primary);
+}
+
+/* Es para modificar los items de la barra de navegación */
+.items {
+    display: inline;
+    letter-spacing: 2px;
+
+}
+
+/* Es para modificar toda la sección de bienvenida, aqui se incluye todo el hero. */
+#Bienvenida {
+    background-color: #DE7512;
+    width: 80%;
+    margin: auto;
+    padding: 5px 15px;
+    border-radius: 20px;
+    color: aliceblue;
+    font-family: "Raleway", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+    padding: 20px 20px;
+    box-shadow: 20px 15px 25px rgb(0, 0, 0);
+}
+
+/* Esto es para modificar la imágen personal que aparece en el hero. */
+.imag {
+    width: 300px;
+    border-radius: 3%;
+    box-shadow: 0 10px 20px black;
+}
+
+/* Es para modificar la sección de Presentación, el quién soy y mi perfil profesional. */
+#Presentacion {
+    display: flex;
+    margin: 50px 60px 50px 60px;
+    gap: 100px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+/* Esto es para crear una animación bonita que engrandece el recuadro de quién soy cuando el cursor le pasa por encima. */
+#soy:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: transform 0.7s ease;
+}
+
+/* Esto es para modificar todo el artículo de quién soy. */
+#soy {
+    padding: 20px;
+    width: 40%;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 20px 20px;
+    font-family: "Raleway", sans-serif;
+    font-size: medium;
+    box-shadow: 20px 15px 25px rgb(0, 0, 0);
+    border-left: 5px solid var(--color-primary);
+}
+
+/* Esto es para modificar el artículo de mi perfil profesional. */
+#perfil {
+    padding: 20px;
+    width: 40%;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 20px 20px;
+    font-family: "Raleway", sans-serif;
+    font-size: medium;
+    box-shadow: 20px 15px 25px rgb(0, 0, 0);
+    border-left: 5px solid var(--color-primary);
+}
+
+/* Esto es para crear otra animación que engrandece el recuadro de mi perfil profesional cuando el cursor le pasa por encima. */
+#perfil:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: transform 0.7s ease;
+}
+
+/* Esto es para modificar todo el div de mi foto junto a mi presentación personal.*/
+.imagen {
+    height: 100%;
+    width: 100%;
+    background-color: var(--color-secondary);
+    background-image: url(./imagenes/fondo_futurista.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* Esto es para modificar todo el contenedor que contiene habilidades técnicas y habilidades blandas, ademas de los iconos. */
+#Habilidades {
+    width: 1080px;
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto 10px auto;
+    gap: 60px;
+    display: flex;
+    background: radial-gradient(#f0f8ff, #e7a05e);
+    padding: 25px 20px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 30px rgb(245, 196, 147);
+}
+
+/* Esto es para modificar como tal la lista completa tanto de habilidades técnicas como de blandas. */
+.lista {
+    list-style: none;
+}
+
+/* Esto es para modificar las imágenes de los íconos. */
+.iconitos {
+    width: 50px;
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+    padding-bottom: 10px;
+}
+
+/* Esto es para modificar el contenedor que contiene los íconos. */
+.iconos-centro {
+    margin: 0;
+}
+
+/* Esto es para modificar el contenedor de habilidades técnicas. */
+#Tecnicas {
+    font-size: large;
+    color: var(--color-secondary);
+    text-align: left;
+    background-color: #faf5e8;
+    width: 38%;
+    padding: 40px 40px;
+    border-radius: 10px;
+    font-family: "Raleway", sans-serif;
+    border-left: 5px solid var(--color-primary);
+}
+
+/* Esto es para modificar el contenedor de habilidades blandas. */
+#Blandas {
+    font-size: large;
+    text-align: left;
+    color: var(--color-secondary);
+    background-color: #faf5e8;
+    border-radius: 10px;
+    padding: 30px 40px;
+    width: 38%;
+    font-family: "Raleway", sans-serif;
+    border-left: 5px solid var(--color-primary);
+}
+
+/* Esto es para modificar el título que dice: "Mi perfíl profesional". */
+.prese {
+    font-family: 'Sugo Pro Classic', sans-serif;
+    letter-spacing: 1px;
+    font-size: x-large;
+    color: var(--color-primary);
+    padding-bottom: -20px;
+}
+
+/* Esto es para modificar el título que dice: "Mis habilidades Técnicas". */
+.habi {
+    font-family: 'Sugo Pro Classic', sans-serif;
+    letter-spacing: 2px;
+    font-size: x-large;
+    color: var(--color-primary);
+    padding-bottom: 1px;
+}
+
+/* Esto es para modificar el contenedor de la imágen personal. */
+.cuafoto {
+    justify-content: left;
+    width: 30%;
+    display: flex;
+}
+
+/* Esto es para modificar el contenedor del texto en el hero, solo el texto, no incluye la imágen. */
+.bienve {
+    justify-content: right;
+    font-size: larger;
+    width: 70%;
+    align-items: center;
+}
+
+/* Esto es para modificar el título en habilidades que dice: "Habilidades". */
+.proyectotitu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 40px 30px 0 30px;
+    color: var(--color-primary);
+    font-family: 'Sugo Pro Classic', sans-serif;
+    font-size: 40px;
+}
+
+/* Esto es para crear la rayita antes del título de Habilidades. */
+.proyectotitu::before {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background-color: var(--color-primary);
+}
+
+/* Esto es para crear la rayita despues del título de Habilidades  */
+.proyectotitu::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background-color: var(--color-primary);
+}
+
+/* Esto es para modificar la linea hr después de mis intereses.*/
+.separador {
+    border: none;
+    height: 2px;
+    background-color: var(--color-primary);
+    margin: 40px 30px;
+}
+
+/* Esto es para modificar el contenedor de proyectos, el que contiene los dos articulos. */
+#Proyectos {
+    margin: 30px 20px 20px 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: center
+}
+
+/* Esto es para modificar la imágen del primer proyecto, es decír, del proyecto de la izquierda. */
+.redise {
+    width: 570px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgb(245, 196, 147);
+}
+
+/* Esto es para modificar todo el artículo del proyecto de Rediseño. */
+#Rediseno {
+    background-color: #fff7de;
+    width: 630px;
+    border-radius: 15px;
+    padding: 20px 30px;
+    box-shadow: 0 0px 30px rgb(245, 196, 147);
+    border: 3px solid #fcc99a;
+}
+
+/* Esto es para modificar el título que dice: "Rediseño Editorial para el Colegio Luján en Medellín". */
+.tituredi {
+    color: var(--color-primary);
+    text-align: left;
+    font-family: 'Sugo Pro Classic', sans-serif;
+    letter-spacing: 1px;
+    font-size: x-large;
+    padding-bottom: 20px;
+}
+
+/* Esto es para modificar todo el artículo del proyecto personal. */
+#Paginamia {
+    background-color: #fff7de;
+    width: 650px;
+    border-radius: 15px;
+    padding: 20px 30px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0px 30px rgb(245, 196, 147);
+    border: 3px solid #fcc99a;
+}
+
+/* Esto es para modificar la imágen del proyecto personal. */
+.perso {
+    width: 400px;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgb(245, 196, 147);
+    margin-bottom: 20px;
+}
+
+/* Esto es para modificar el título que dice: "Proyecto personal aplicando conceptos de Diseño Web". */
+.cosi {
+    color: var(--color-primary);
+    text-align: right;
+    font-family: 'Sugo Pro Classic', sans-serif;
+    letter-spacing: 1px;
+    font-size: x-large;
+    padding-bottom: 20px;
+}
+
+/* Esto es para modificar el párrafo del proyecto personal. */
+.texto {
+    font-family: "Raleway", sans-serif;
+    padding-bottom: 20px;
+}
+
+/* Esto es para modificar toda la sección de Intereses personales. */
+#Intereses {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Esto es para modificar todos los articulos de intereses, cada articulo corresponde a su imágen y a su respectivo texto. */
+.interesitos {
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Esto es para modificar las imágenes de intereses personales. */
+.Imaginis {
+    width: 240px;
+    height: 170px;
+    border-radius: 15px;
+    border: 2px solid var(--color-primary);
+}
+
+/* Esto es para crear una animación para las imágenes de intereses personales. */
+.Imaginis:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: transform 0.7s ease;
+}
+/* Esto es para modificar el tamaño de la primera imágen de intereses personales. */
+.interesit {
+    width: 230px;
+}
+
+/* Esto es para modificar la lista que envuelve a los textos de cada imágen en intereses personales. */
+.itemsitos {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    list-style: none;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+    font-family: "Raleway", sans-serif;
+    margin-left: 50px;
+    margin-bottom: 20px;
+}
+
+/* Es para modificar los textos de cada imágen en los intereses personales. */
+.itemslist {
+    font-size: x-large;
+    font-family: 'Sugo Pro Classic', sans-serif;
+    color: var(--color-primary);
+    margin: 10px;
+}
+
+/* Esto es para modificar el título que dice: "Mis intereses". */
+.intere {
+    color: var(--color-primary);
+    text-align: center;
+    font-family: 'Sugo Pro Classic', sans-serif;
+    letter-spacing: 1px;
+    font-size: 40px;
+    padding-bottom: 20px;
+    margin: 20px 0 5px 20px;
+}
+
+/* Esto es para modificar el párrafo de "Mis Intereses". */
+.texti {
+    font-family: "Raleway", sans-serif;
+    margin-left: 30px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: larger;
+}
+
+/* Esto es para modificar todo el contenedor footer */
+.final {
+    background-image: url(./imagenes/3d-render-abstract-background-with-network-communications-design.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 50px;
+}
+
+/* Esto es para modificar los h3 del footer */
+.todos {
+    color: aliceblue;
+    text-align: center;
+    font-family: "Raleway", sans-serif;
+}
+
+/* De aquí para abajo hay varias cositas que jummmm, complicado, unas las hice yo y otras directamente la IA*/
+
+/* Esto es para documentar la sección del formulario, aqui se cambia todo. */
+#Contacto {
+    width: 650px;
+    height: 440px;
+    background: #fff7de;
+    border-radius: 15px;
+    box-shadow: 0 0 50px -5px rgb(255, 166, 77);
+    margin: 0 auto;
+    margin-bottom: 70px;
+    margin-top: 20px;
+    padding: 20px 30px;
+    max-width: calc(100vw - 40px);
+    box-sizing: border-box;
+    font-family: "Raleway", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Esto es para crear una animación cuando se pase por encima del formulario. */
+#Contacto:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: transform 0.7s ease;
+}
+
+/* Desde aquí se modifica la imágen del formulario. */
+.caballo {
+    width: 270px;
+    height: 340px;
+    margin-left: 80px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 15px;
+    box-shadow: 0 0 20px -5px rgb(255, 166, 77);
+}
+
+/* Esto es para modificar el título que dice: "Contáctame". */
+.contac {
+    margin: 10px 0;
+    padding-bottom: 10px;
+    width: 180px;
+    color: var(--color-primary);
+    border-bottom: 3px solid rgb(245, 196, 147);
+    font-family: 'Sugo Pro Classic', sans-serif;
+    font-size: xx-large;
+}
+
+/* Esto es para modificar los inputs del formulario */
+.prime {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    background: none;
+    outline: none;
+    resize: none;
+    border: 0;
+    font-family: "Raleway", sans-serif;
+    transition: all .3s;
+    border-bottom: 2px solid rgb(245, 196, 147);
+}
+
+/* Esto es para la linea naranjita que se genera en cada input */
+input:focus {
+    border-bottom: 2px solid rgb(245, 196, 147);
+}
+
+/* Esto es para modificar el texto que está antes de cada input. */
+.form p::before {
+    content: attr(type);
+    display: block;
+    margin: 28px 0 0;
+    font-size: 14px;
+    color: var(--color-primary);
+}
+
+/* Esto es para modificar el botón de contactar en el formulario. */
+.form button {
+    float: right;
+    padding: 8px 12px;
+    margin: 8px 0 0;
+    font-family: "Raleway", sans-serif;
+    border: 2px solid rgb(245, 196, 147);
+    background: 0;
+    color: var(--color-primary);
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* Esto es para crear un efecto o animación en el botón de contactar. */
+.form button:hover {
+    background: rgb(245, 196, 147);
+    color: #fff;
+}
+
+/* A partir de aquí inicia la documentación para el diseño responsivo. */
+
+/* Esto es para configurar todo el Responsive design. */
+@media (max-width: 768px) {
+    .barra {
+        padding: 15px 20px;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    /* Esto es para modificar el menú hamburguesa. */
+    .hamburguesa {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        margin-left: auto;
+        padding: 5px;
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    /* Esto es para modficar los span del menú hamburguesa. */
+    .hamburguesa span {
+        display: block;
+        width: 28px;
+        height: 3px;
+        background-color: var(--color-primary);
+        border-radius: 2px;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    /* Esto es para modificar la animación de las opciones del menú hamburguesa. */
+    .hamburguesa.activo span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+    .hamburguesa.activo span:nth-child(2) { opacity: 0; }
+    .hamburguesa.activo span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+
+    /* Esto es para modificar el menú hamburguesa */
+    #menu {
+        display: none;
+    }
+
+    /* Esto es para configurar el menú hamburguesa cuando está abierto. */
+    #menu.abierto {
+        display: block;
+    }
+
+    /* Esto es para modificar la lista del menú hamburguesa. */
+    #menu ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    /* Esto es para modificar los items de la lista del menú hamburguesa. */
+    .items {
+        display: block;
+    }
+
+    /* Esto es para modificar los enlaces de la barra de navegación. */
+    .nave {
+        display: block;
+        padding: 12px;
+    }
+
+    /* Esto es para modificar la sección de Bienvenida. */
+    #Bienvenida {
+        flex-direction: column;
+        width: 90%;
+        gap: 20px;
+        padding: 20px 15px;
+        box-shadow: 0 10px 20px rgb(0, 0, 0);
+        text-align: center;
+    }
+
+    /* Esto es para modificar el contenedor de la foto personal del hero o Bienvenida */
+    .cuafoto {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Esto es para modificar como tal la foto personal del hero. */
+    .imag {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    /* Esto es para modificar todo el apartado de presentación personal en el hero, pero solo el texto. */
+    .bienve {
+        width: 100%;
+        font-size: medium;
+    }
+
+    /* Esto es para modificar toda la sección de quién soy y mi perfil profesional. */
+    #Presentacion {
+        flex-direction: column;
+        gap: 30px;
+        margin: 30px 15px;
+    }
+
+    /* Esto es para modificar el artículo de quién soy. */
+    #soy {
+        width: 100%;
+        height: auto;
+        box-shadow: 0 10px 20px rgb(0, 0, 0);
+    }
+
+    /* Esto es para modificar el artículo de mi perfil profesional. */
+    #perfil {
+        width: 100%;
+        height: auto;
+        box-shadow: 0 10px 20px rgb(0, 0, 0);
+    }
+
+    /* Esto es para modificar toda la sección de habilidades */
+    #Habilidades {
+        flex-direction: column;
+        width: 90%;
+        gap: 25px;
+        padding: 20px 15px;
+        box-shadow: 0 5px 20px rgb(245, 196, 147);
+    }
+
+    /* Esto es para modificar el artículo de habilidades técnicas */
+    #Tecnicas {
+        width: 100%;
+        padding: 20px;
+        font-size: medium;
+    }
+
+    /* Esto es para modificar el artículo de habilidades blandas. */
+    #Blandas {
+        width: 100%;
+        padding: 20px;
+        font-size: medium;
+    }
+
+    /* Esto es para modificar el div que recubre los íconos del centro de habilidades. */
+    .iconos-centro {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Esto es para modificar los íconos como tal en la sección de habilidades. */
+    .iconitos {
+        width: 45px;
+        padding-bottom: 0;
+    }
+
+    /* Esto es para modificar la sección de proyectos. */
+    #Proyectos {
+        flex-direction: column;
+        align-items: center;
+        margin: 20px 15px;
+        gap: 25px;
+    }
+
+    /* Esto es para modificar el primer artículo que corresponde al primer proyecto. */
+    #Rediseno {
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+    /* Esto es para modificar el segundo artículo que corresponde al segundo proyecto. */
+    #Paginamia {
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+    /* Esto es para modificar la imágen del primer proyecto. */
+    .redise {
+        width: 100%;
+    }
+
+    /* Esto es para modificar la imágen del segundo proyecto. */
+    .perso {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    /* Esto es para modificar el título del primer proyecto. */
+    .tituredi {
+        text-align: left;
+        font-size: large;
+        padding-bottom: 15px;
+    }
+
+    /* Esto es para modificar el título del segundo proyecto. */
+    .cosi {
+        text-align: left;
+        font-size: large;
+        padding-bottom: 15px;
+    }
+
+    /* Esto es para modificar toda la sección de intereses. */
+    #Intereses {
+        margin: 30px 15px;
+    }
+
+    /* Esto es para modificar el título de mis intereses. */
+    .intere {
+        font-size: 30px;
+        margin: 20px 0 5px 0;
+    }
+
+    /* Esto es para modificar el párrafo de mis intereses. */
+    .texti {
+        margin: 0 0 25px 0;
+        font-size: medium;
+    }
+
+    /* Esto es para modificar la lista de mis intereses. */
+    .itemsitos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 15px;
+        margin: 0;
+        justify-items: center;
+    }
+
+    /* Esto es para modificar el primer interés. */
+    .interesit {
+        width: 100%;
+    }
+
+    /* Esto es para modificar los otros tres intereses. */
+    .interesitos {
+        width: 100%;
+    }
+
+    /* Esto es para modificar todas las imágenenes de mis intereses. */
+    .Imaginis {
+        width: 100%;
+        height: 120px;
+        object-fit: cover;
+    }
+
+    /* Esto es para modificar los titulos de mis intereses. */
+    .itemslist {
+        font-size: large;
+        margin: 10px 0 0 0;
+    }
+
+    /* Esto es para modificar toda la sección de contáctame. */
+    #Contacto {
+        flex-direction: column;
+        height: auto;
+        width: 90%;
+        padding: 25px 20px;
+        margin: 20px auto 50px auto;
+        gap: 25px;
+    }
+
+    /* Esto es para modificar todo el formulario de contáctame. */
+    .form {
+        width: 100%;
+    }
+
+    /* Esto es para modificar la imágen del contáctame. */
+    .caballo {
+        width: 100%;
+        height: 180px;
+        margin-left: 0;
+        object-fit: cover;
+    }
+
+    /* Esto es para modificar todo el footer. */
+    .final {
+        padding: 30px 20px;
+    }
+
+    /* Esto es para modificar los textos del footer. */
+    .todos {
+        font-size: medium;
+        line-height: 1.5;
+    }
+}
